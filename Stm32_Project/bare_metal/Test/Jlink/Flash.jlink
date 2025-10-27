@@ -1,0 +1,9 @@
+device STM32F103C8
+speed 4000
+si SWD
+r
+h
+loadfile "/home/namduy/Documents/Stm32_Project/bare_metal/Test/Bin/robot_line.hex" 0x08000000
+r
+g
+exit

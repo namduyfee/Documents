@@ -1,0 +1,1698 @@
+Archive member included to satisfy reference by file (symbol)
+
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+                              ./FreeRtos_CM3/Output/heap_4.o (memset)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+                              ./FreeRtos_CM3/Output/queue.o (memcpy)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+                              ./Output/RCC_Driver.o (pow)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o) (finite)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o) (__ieee754_pow)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o) (fabs)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o) (scalbn)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o) (__math_uflow)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o) (__ieee754_sqrt)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o) (__aeabi_dmul)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+                              ./Output/Kalman_Filter.o (__aeabi_fmul)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o) (__aeabi_dsub)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+                              ./Output/RCC_Driver.o (__aeabi_ddiv)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o) (__aeabi_dcmpeq)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o) (__aeabi_dcmpun)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+                              ./Output/RCC_Driver.o (__aeabi_d2uiz)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+                              ./Output/Kalman_Filter.o (__aeabi_fsub)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)
+                              ./Output/Kalman_Filter.o (__aeabi_fdiv)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o) (__errno)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o) (_impure_ptr)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o) (__sf)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o) (_fwalk_sglue)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o) (__sread)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o) (_close_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o) (errno)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o) (_lseek_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o) (_read_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o) (_write_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o) (__retarget_lock_init_recursive)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o) (_free_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o) (_malloc_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o) (__malloc_lock)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o) (_fclose_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o) (__sflush_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o) (_sbrk_r)
+/opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+                              /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o) (sysconf)
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00010000         xr
+SRAM             0x20000000         0x00005000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ./FreeRtos_CM3/Output/croutine.o
+LOAD ./FreeRtos_CM3/Output/event_groups.o
+LOAD ./FreeRtos_CM3/Output/heap_4.o
+LOAD ./FreeRtos_CM3/Output/list.o
+LOAD ./FreeRtos_CM3/Output/port.o
+LOAD ./FreeRtos_CM3/Output/queue.o
+LOAD ./FreeRtos_CM3/Output/stream_buffer.o
+LOAD ./FreeRtos_CM3/Output/tasks.o
+LOAD ./FreeRtos_CM3/Output/timers.o
+LOAD ./Output/config.o
+LOAD ./Output/freeRTOS_hook.o
+LOAD ./Output/handler.o
+LOAD ./Output/main.o
+LOAD ./Output/startup_STM32F1.o
+LOAD ./Output/syscalls.o
+LOAD ./Output/vTask1.o
+LOAD ./Output/vTask2.o
+LOAD ./Output/vTask3.o
+LOAD ./Output/vTask4.o
+LOAD ./Output/ADC_Driver.o
+LOAD ./Output/AFIO_Driver.o
+LOAD ./Output/DMA_Driver.o
+LOAD ./Output/EXTI_Driver.o
+LOAD ./Output/FLASH_Driver.o
+LOAD ./Output/GPIO_Driver.o
+LOAD ./Output/I2C_Driver.o
+LOAD ./Output/NVIC_Driver.o
+LOAD ./Output/RCC_Driver.o
+LOAD ./Output/SPI_Driver.o
+LOAD ./Output/TIM_Driver.o
+LOAD ./Output/USART_Driver.o
+LOAD ./Output/Encoder.o
+LOAD ./Output/Kalman_Filter.o
+LOAD ./Output/Motor.o
+LOAD ./Output/RC522.o
+LOAD ./Output/Servo.o
+LOAD /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a
+LOAD /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a
+LOAD /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+START GROUP
+LOAD /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a
+END GROUP
+
+.text           0x08000000     0x95dc
+ *(.isr_vector)
+ .isr_vector    0x08000000       0xec ./Output/startup_STM32F1.o
+                0x08000000                vectors
+ *(.isr_vector)
+ *(.text)
+ .text          0x080000ec        0x0 ./FreeRtos_CM3/Output/croutine.o
+ .text          0x080000ec      0x5e0 ./FreeRtos_CM3/Output/event_groups.o
+                0x080000ec                xEventGroupCreate
+                0x0800011a                xEventGroupSync
+                0x08000274                xEventGroupWaitBits
+                0x08000410                xEventGroupClearBits
+                0x0800047e                xEventGroupGetBitsFromISR
+                0x080004c4                xEventGroupSetBits
+                0x080005d8                vEventGroupDelete
+                0x08000656                vEventGroupSetBitsCallback
+                0x08000670                vEventGroupClearBitsCallback
+ .text          0x080006cc      0x4e4 ./FreeRtos_CM3/Output/heap_4.o
+                0x080006cc                pvPortMalloc
+                0x08000848                vPortFree
+                0x080008f8                xPortGetFreeHeapSize
+                0x0800090c                xPortGetMinimumEverFreeHeapSize
+                0x08000920                vPortInitialiseBlocks
+                0x0800092c                pvPortCalloc
+                0x08000af4                vPortGetHeapStats
+ .text          0x08000bb0      0x15e ./FreeRtos_CM3/Output/list.o
+                0x08000bb0                vListInitialise
+                0x08000bee                vListInitialiseItem
+                0x08000c06                vListInsertEnd
+                0x08000c4c                vListInsert
+                0x08000cbc                uxListRemove
+ *fill*         0x08000d0e        0x2 
+ .text          0x08000d10      0x40c ./FreeRtos_CM3/Output/port.o
+                0x08000d10                pxPortInitialiseStack
+                0x08000dc0                SVC_Handler
+                0x08000e06                xPortStartScheduler
+                0x08000ee8                vPortEndScheduler
+                0x08000f1c                vPortEnterCritical
+                0x08000f7c                vPortExitCritical
+                0x08000fcc                PendSV_Handler
+                0x08001016                SysTick_Handler
+                0x0800105c                vPortSetupTimerInterrupt
+                0x080010a0                vPortValidateInterruptPriority
+ .text          0x0800111c     0x11bc ./FreeRtos_CM3/Output/queue.o
+                0x0800111c                xQueueGenericReset
+                0x0800123c                xQueueGenericCreate
+                0x08001316                xQueueGenericSend
+                0x08001514                xQueueGenericSendFromISR
+                0x08001678                xQueueGiveFromISR
+                0x080017c0                xQueueReceive
+                0x08001980                xQueueSemaphoreTake
+                0x08001b24                xQueuePeek
+                0x08001ce8                xQueueReceiveFromISR
+                0x08001e16                xQueuePeekFromISR
+                0x08001ee8                uxQueueMessagesWaiting
+                0x08001f24                uxQueueSpacesAvailable
+                0x08001f6a                uxQueueMessagesWaitingFromISR
+                0x08001fa4                vQueueDelete
+                0x080021ae                xQueueIsQueueEmptyFromISR
+                0x08002224                xQueueIsQueueFullFromISR
+                0x0800226e                vQueueWaitForMessageRestricted
+ .text          0x080022d8      0xcd6 ./FreeRtos_CM3/Output/stream_buffer.o
+                0x080022d8                xStreamBufferGenericCreate
+                0x080023a6                vStreamBufferDelete
+                0x080023f4                xStreamBufferReset
+                0x08002472                xStreamBufferSetTriggerLevel
+                0x080024cc                xStreamBufferSpacesAvailable
+                0x08002540                xStreamBufferBytesAvailable
+                0x0800257a                xStreamBufferSend
+                0x08002714                xStreamBufferSendFromISR
+                0x0800288a                xStreamBufferReceive
+                0x080029ba                xStreamBufferNextMessageLengthBytes
+                0x08002a42                xStreamBufferReceiveFromISR
+                0x08002b9a                xStreamBufferIsEmpty
+                0x08002be8                xStreamBufferIsFull
+                0x08002c48                xStreamBufferSendCompletedFromISR
+                0x08002cd2                xStreamBufferReceiveCompletedFromISR
+ *fill*         0x08002fae        0x2 
+ .text          0x08002fb0     0x2530 ./FreeRtos_CM3/Output/tasks.o
+                0x08002fb0                xTaskCreate
+                0x08003278                vTaskDelete
+                0x080033a0                xTaskDelayUntil
+                0x0800349c                vTaskDelay
+                0x08003504                uxTaskPriorityGet
+                0x08003538                uxTaskPriorityGetFromISR
+                0x08003590                vTaskPrioritySet
+                0x08003724                vTaskSuspend
+                0x080038c4                vTaskResume
+                0x080039d0                xTaskResumeFromISR
+                0x08003b0c                vTaskStartScheduler
+                0x08003bb0                vTaskEndScheduler
+                0x08003be0                vTaskSuspendAll
+                0x08003bfc                xTaskResumeAll
+                0x08003df4                xTaskGetTickCount
+                0x08003e10                xTaskGetTickCountFromISR
+                0x08003e34                uxTaskGetNumberOfTasks
+                0x08003e48                pcTaskGetName
+                0x08003e90                xTaskCatchUpTicks
+                0x08003ee8                xTaskIncrementTick
+                0x08004114                vTaskSwitchContext
+                0x08004214                vTaskPlaceOnEventList
+                0x0800425c                vTaskPlaceOnUnorderedEventList
+                0x08004308                vTaskPlaceOnEventListRestricted
+                0x08004394                xTaskRemoveFromEventList
+                0x08004540                vTaskRemoveFromUnorderedEventList
+                0x080046c0                vTaskSetTimeOutState
+                0x0800470c                vTaskInternalSetTimeOutState
+                0x08004738                xTaskCheckForTimeOut
+                0x08004804                vTaskMissedYield
+                0x0800497c                xTaskGetCurrentTaskHandle
+                0x08004998                xTaskGetSchedulerState
+                0x080049d4                uxTaskResetEventItemValue
+                0x08004a04                ulTaskGenericNotifyTake
+                0x08004adc                xTaskGenericNotifyWait
+                0x08004be4                xTaskGenericNotify
+                0x08004e38                xTaskGenericNotifyFromISR
+                0x080050fc                vTaskGenericNotifyGiveFromISR
+                0x0800530c                xTaskGenericNotifyStateClear
+                0x08005380                ulTaskGenericNotifyValueClear
+ .text          0x080054e0      0x8b8 ./FreeRtos_CM3/Output/timers.o
+                0x080054e0                xTimerCreateTimerTask
+                0x08005544                xTimerCreate
+                0x080055f6                xTimerGenericCommand
+                0x08005690                xTimerGetTimerDaemonTaskHandle
+                0x080056c8                xTimerGetPeriod
+                0x080056fe                vTimerSetReloadMode
+                0x08005764                xTimerGetReloadMode
+                0x080057b6                uxTimerGetReloadMode
+                0x080057ce                xTimerGetExpiryTime
+                0x08005808                pcTimerGetName
+                0x08005cc4                xTimerIsTimerActive
+                0x08005d16                pvTimerGetTimerID
+                0x08005d56                vTimerSetTimerID
+ .text          0x08005d98       0x54 ./Output/config.o
+                0x08005d98                config_STM32F1
+ .text          0x08005dec       0x12 ./Output/freeRTOS_hook.o
+                0x08005dec                vApplicationMallocFailedHook
+                0x08005df2                vApplicationStackOverflowHook
+ *fill*         0x08005dfe        0x2 
+ .text          0x08005e00       0x5c ./Output/handler.o
+                0x08005e00                HardFault_Handler
+                0x08005e0a                EXTI0_IRQHandler
+                0x08005e2c                USART1_IRQHandler
+ .text          0x08005e5c       0x80 ./Output/main.o
+                0x08005e5c                main
+ .text          0x08005edc       0x90 ./Output/startup_STM32F1.o
+                0x08005edc                Reset_Handler
+                0x08005f60                RTC_Alarm_IRQHandler
+                0x08005f60                EXTI2_IRQHandler
+                0x08005f60                DebugMon_Handler
+                0x08005f60                TIM1_CC_IRQHandler
+                0x08005f60                NMI_Handler
+                0x08005f60                EXTI3_IRQHandler
+                0x08005f60                I2C2_EV_IRQHandler
+                0x08005f60                UsageFault_Handler
+                0x08005f60                ADC1_2_IRQHandler
+                0x08005f60                SPI1_IRQHandler
+                0x08005f60                TAMPER_IRQHandler
+                0x08005f60                DMA1_Channel4_IRQHandler
+                0x08005f60                USART3_IRQHandler
+                0x08005f60                RTC_IRQHandler
+                0x08005f60                DMA1_Channel7_IRQHandler
+                0x08005f60                CAN1_RX1_IRQHandler
+                0x08005f60                TIM4_IRQHandler
+                0x08005f60                I2C1_EV_IRQHandler
+                0x08005f60                DMA1_Channel6_IRQHandler
+                0x08005f60                TIM3_IRQHandler
+                0x08005f60                RCC_IRQHandler
+                0x08005f60                TIM1_TRG_COM_IRQHandler
+                0x08005f60                DMA1_Channel1_IRQHandler
+                0x08005f60                Default_Handler
+                0x08005f60                EXTI15_10_IRQHandler
+                0x08005f60                EXTI9_5_IRQHandler
+                0x08005f60                SPI2_IRQHandler
+                0x08005f60                MemManage_Handler
+                0x08005f60                DMA1_Channel5_IRQHandler
+                0x08005f60                EXTI4_IRQHandler
+                0x08005f60                USB_LP_CAN1_RX0_IRQHandler
+                0x08005f60                USB_HP_CAN1_TX_IRQHandler
+                0x08005f60                DMA1_Channel3_IRQHandler
+                0x08005f60                TIM1_UP_IRQHandler
+                0x08005f60                WWDG_IRQHandler
+                0x08005f60                TIM2_IRQHandler
+                0x08005f60                PVD_Handler
+                0x08005f60                TIM1_BRK_IRQHandler
+                0x08005f60                EXTI1_IRQHandler
+                0x08005f60                USART2_IRQHandler
+                0x08005f60                I2C2_ER_IRQHandler
+                0x08005f60                DMA1_Channel2_IRQHandler
+                0x08005f60                CAN1_SCE_IRQHandler
+                0x08005f60                FLASH_IRQHandler
+                0x08005f60                BusFault_Handler
+                0x08005f60                I2C1_ER_IRQHandler
+                0x08005f60                USBWakeUp_IRQHandler
+ .text          0x08005f6c       0xcc ./Output/syscalls.o
+                0x08005f6c                _sbrk
+                0x08005fa8                _close
+                0x08005fbe                _fstat
+                0x08005fdc                _isatty
+                0x08005ff0                _lseek
+                0x08006008                _read
+                0x08006020                _write
+ .text          0x08006038       0x14 ./Output/vTask1.o
+                0x08006038                vTask1
+ .text          0x0800604c       0x20 ./Output/vTask2.o
+                0x0800604c                vTask2
+ .text          0x0800606c       0x68 ./Output/vTask3.o
+                0x0800606c                vTask3
+ .text          0x080060d4      0x1dc ./Output/vTask4.o
+                0x080060d4                vTask4
+ .text          0x080062b0      0x108 ./Output/ADC_Driver.o
+                0x080062b0                config_ADC1
+ .text          0x080063b8       0x38 ./Output/AFIO_Driver.o
+                0x080063b8                config_AFIO
+ .text          0x080063f0       0xd4 ./Output/DMA_Driver.o
+                0x080063f0                config_DMA1
+                0x0800648c                initDMAChannel
+ .text          0x080064c4       0x28 ./Output/EXTI_Driver.o
+                0x080064c4                config_EXTI
+ .text          0x080064ec      0x3a4 ./Output/FLASH_Driver.o
+                0x080064ec                config_FLASH
+                0x08006508                Flash_Lock
+                0x08006524                Flash_Unlock
+                0x08006548                Flash_Erase
+                0x080065b4                Flash_Write_16bits
+                0x08006640                Flash_Read_16bits
+                0x08006692                Flash_Write_8bits
+                0x0800671c                Flash_Read_8bits
+                0x0800676c                Flash_Write_32bits
+                0x08006824                Flash_Read_32bits
+ .text          0x08006890      0x1b0 ./Output/GPIO_Driver.o
+                0x08006890                config_GPIOA
+                0x08006934                config_GPIOC
+                0x08006968                config_GPIOB
+                0x080069a0                write_pin
+                0x080069ee                read_gpio
+                0x08006a12                toggle_pin
+ .text          0x08006a40      0x440 ./Output/I2C_Driver.o
+                0x08006a40                config_I2C
+                0x08006adc                start_I2C
+                0x08006b20                stop_I2C
+                0x08006b40                send_address_I2C
+                0x08006b80                write_I2C
+                0x08006bc4                write_mutil_I2C
+                0x08006c1c                read_I2C
+ .text          0x08006e80       0xd4 ./Output/NVIC_Driver.o
+                0x08006f36                config_NVIC
+ *fill*         0x08006f54        0x4 
+ .text          0x08006f58      0x2fc ./Output/RCC_Driver.o
+                0x08006f58                config_RCC
+ .text          0x08007254      0x12c ./Output/SPI_Driver.o
+                0x08007254                config_SPI1
+                0x080072fc                transmit_SPI
+                0x08007340                receive_SPI
+ .text          0x08007380      0x31c ./Output/TIM_Driver.o
+                0x08007380                config_TIM1
+                0x08007488                config_TIM2
+                0x08007530                config_TIM3
+                0x080075f0                config_TIM4
+                0x08007640                toggle_led
+                0x08007664                delayUs
+ .text          0x0800769c       0xf4 ./Output/USART_Driver.o
+                0x0800769c                config_UART1
+                0x080076d8                config_UART2
+                0x08007734                config_UART3
+ .text          0x08007790      0x39c ./Output/Encoder.o
+                0x08007790                set_up_motor
+                0x0800792c                go_to_pos
+                0x08007af0                max_two_pos
+                0x08007b18                test_en
+ .text          0x08007b2c      0x1b8 ./Output/Kalman_Filter.o
+                0x08007b2c                Kalman_init
+                0x08007b66                Kalman_update
+                0x08007c0e                compute_mean
+                0x08007c62                compute_variance
+                0x08007cd2                kalman_filter_init_with_sample
+ .text          0x08007ce4       0xc0 ./Output/Motor.o
+                0x08007ce4                control_DC1
+                0x08007d14                control_DC2
+                0x08007d44                control_DC3
+                0x08007d74                control_DC4
+ .text          0x08007da4      0x490 ./Output/RC522.o
+                0x08007da4                RC522_WriteReg
+                0x08007de8                RC522_ReadReg
+                0x08007e34                RC522_SetBits
+                0x08007e6a                RC522_ClearBits
+                0x08007eaa                RC522_Reset
+                0x08007efc                RC522_Init
+                0x08007f20                RC522_AntennaOn
+                0x08007f40                RC522_AntennaOff
+                0x08007f50                RC522_ToCard
+                0x080080aa                RC522_Request
+                0x080080f4                RC522_Anticoll
+                0x08008166                RC522_Halt
+                0x0800819a                RC522_CalculateCRC
+ .text          0x08008234       0xd8 ./Output/Servo.o
+                0x08008234                servo1
+                0x080082a0                servo2
+ .text          0x0800830c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+ .text          0x0800830c       0xec /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+                0x0800830c                memcpy
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+ .text          0x080083f8        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+ .text          0x080083f8      0x254 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+ .text          0x0800864c      0x168 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+ .text          0x080087b4      0x378 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+                0x080087b4                __aeabi_drsub
+                0x080087bc                __aeabi_dsub
+                0x080087bc                __subdf3
+                0x080087c0                __adddf3
+                0x080087c0                __aeabi_dadd
+                0x08008a38                __aeabi_ui2d
+                0x08008a38                __floatunsidf
+                0x08008a58                __floatsidf
+                0x08008a58                __aeabi_i2d
+                0x08008a7c                __extendsfdf2
+                0x08008a7c                __aeabi_f2d
+                0x08008ac0                __aeabi_ul2d
+                0x08008ac0                __floatundidf
+                0x08008ad0                __floatdidf
+                0x08008ad0                __aeabi_l2d
+ .text          0x08008b2c      0x424 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+                0x08008b2c                __aeabi_dmul
+                0x08008b2c                __muldf3
+                0x08008d80                __aeabi_ddiv
+                0x08008d80                __divdf3
+ .text          0x08008f50      0x110 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+                0x08008f50                __gtdf2
+                0x08008f50                __gedf2
+                0x08008f58                __ltdf2
+                0x08008f58                __ledf2
+                0x08008f60                __cmpdf2
+                0x08008f60                __eqdf2
+                0x08008f60                __nedf2
+                0x08008fdc                __aeabi_cdrcmple
+                0x08008fec                __aeabi_cdcmple
+                0x08008fec                __aeabi_cdcmpeq
+                0x08008ffc                __aeabi_dcmpeq
+                0x08009010                __aeabi_dcmplt
+                0x08009024                __aeabi_dcmple
+                0x08009038                __aeabi_dcmpge
+                0x0800904c                __aeabi_dcmpgt
+ .text          0x08009060       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+                0x08009060                __aeabi_dcmpun
+                0x08009060                __unorddf2
+ .text          0x0800908c       0x40 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+                0x0800908c                __fixunsdfsi
+                0x0800908c                __aeabi_d2uiz
+ .text          0x080090cc      0x21c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+                0x080090cc                __aeabi_frsub
+                0x080090d4                __subsf3
+                0x080090d4                __aeabi_fsub
+                0x080090d8                __aeabi_fadd
+                0x080090d8                __addsf3
+                0x08009238                __aeabi_ui2f
+                0x08009238                __floatunsisf
+                0x08009240                __aeabi_i2f
+                0x08009240                __floatsisf
+                0x0800925c                __floatundisf
+                0x0800925c                __aeabi_ul2f
+                0x0800926c                __floatdisf
+                0x0800926c                __aeabi_l2f
+ .text          0x080092e8      0x2a0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)
+                0x080092e8                __mulsf3
+                0x080092e8                __aeabi_fmul
+                0x08009450                __divsf3
+                0x08009450                __aeabi_fdiv
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+ .text          0x08009588        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+ *(.rodata)
+ .rodata        0x08009588        0x4 ./FreeRtos_CM3/Output/heap_4.o
+ .rodata        0x0800958c        0x4 ./FreeRtos_CM3/Output/port.o
+ .rodata        0x08009590        0x9 ./FreeRtos_CM3/Output/tasks.o
+                0x08009590                uxTopUsedPriority
+ *fill*         0x08009599        0x3 
+ .rodata        0x0800959c        0x8 ./FreeRtos_CM3/Output/timers.o
+ .rodata        0x080095a4       0x36 ./Output/main.o
+                0x080095dc                        . = ALIGN (0x4)
+ *fill*         0x080095da        0x2 
+                0x080095dc                        _etext = .
+                0x0800b790                        _la_data = LOADADDR (.data)
+
+.glue_7         0x080095dc        0x0
+ .glue_7        0x080095dc        0x0 linker stubs
+
+.glue_7t        0x080095dc        0x0
+ .glue_7t       0x080095dc        0x0 linker stubs
+
+.vfp11_veneer   0x080095dc        0x0
+ .vfp11_veneer  0x080095dc        0x0 linker stubs
+
+.v4_bx          0x080095dc        0x0
+ .v4_bx         0x080095dc        0x0 linker stubs
+
+.iplt           0x080095dc        0x0
+ .iplt          0x080095dc        0x0 ./FreeRtos_CM3/Output/event_groups.o
+
+.text.memset    0x080095dc       0x9c
+ .text.memset   0x080095dc       0x9c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+                0x080095dc                memset
+
+.text.pow       0x08009678       0xdc
+ .text.pow      0x08009678       0xdc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+                0x08009678                pow
+
+.text.finite    0x08009754        0xc
+ .text.finite   0x08009754        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+                0x08009754                finite
+
+.text.__ieee754_pow
+                0x08009760      0xbc8
+ .text.__ieee754_pow
+                0x08009760      0xbc8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+                0x08009760                __ieee754_pow
+
+.text.fabs      0x0800a328        0x8
+ .text.fabs     0x0800a328        0x8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+                0x0800a328                fabs
+
+.text.scalbn    0x0800a330       0xfc
+ .text.scalbn   0x0800a330       0xfc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+                0x0800a330                scalbn
+
+.text.with_errno
+                0x0800a42c       0x18
+ .text.with_errno
+                0x0800a42c       0x18 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+
+.text.xflow     0x0800a444       0x30
+ .text.xflow    0x0800a444       0x30 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+
+.text.__math_uflow
+                0x0800a474        0xc
+ .text.__math_uflow
+                0x0800a474        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a474                __math_uflow
+
+.text.__math_may_uflow
+                0x0800a480        0xc
+ .text.__math_may_uflow
+                0x0800a480        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a480                __math_may_uflow
+
+.text.__math_oflow
+                0x0800a48c        0xc
+ .text.__math_oflow
+                0x0800a48c        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a48c                __math_oflow
+
+.text.__math_divzero
+                0x0800a498       0x34
+ .text.__math_divzero
+                0x0800a498       0x34 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a498                __math_divzero
+
+.text.__math_invalid
+                0x0800a4cc       0x3c
+ .text.__math_invalid
+                0x0800a4cc       0x3c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a4cc                __math_invalid
+
+.text.__math_check_uflow
+                0x0800a508       0x24
+ .text.__math_check_uflow
+                0x0800a508       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a508                __math_check_uflow
+
+.text.__math_check_oflow
+                0x0800a52c       0x40
+ .text.__math_check_oflow
+                0x0800a52c       0x40 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+                0x0800a52c                __math_check_oflow
+
+.text.__ieee754_sqrt
+                0x0800a56c      0x1dc
+ .text.__ieee754_sqrt
+                0x0800a56c      0x1dc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+                0x0800a56c                __ieee754_sqrt
+
+.text.__errno   0x0800a748        0xc
+ .text.__errno  0x0800a748        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+                0x0800a748                __errno
+
+.text.stdio_exit_handler
+                0x0800a754       0x18
+ .text.stdio_exit_handler
+                0x0800a754       0x18 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+
+.text.cleanup_stdio
+                0x0800a76c       0x40
+ .text.cleanup_stdio
+                0x0800a76c       0x40 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+
+.text.__fp_lock
+                0x0800a7ac       0x1c
+ .text.__fp_lock
+                0x0800a7ac       0x1c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+
+.text.__fp_unlock
+                0x0800a7c8       0x1c
+ .text.__fp_unlock
+                0x0800a7c8       0x1c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+
+.text.global_stdio_init.part.0
+                0x0800a7e4       0xf0
+ .text.global_stdio_init.part.0
+                0x0800a7e4       0xf0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+
+.text.__sfp     0x0800a8d4       0xc0
+ .text.__sfp    0x0800a8d4       0xc0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x0800a8d4                __sfp
+
+.text.__sinit   0x0800a994       0x3c
+ .text.__sinit  0x0800a994       0x3c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x0800a994                __sinit
+
+.text.__sfp_lock_acquire
+                0x0800a9d0        0xc
+ .text.__sfp_lock_acquire
+                0x0800a9d0        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x0800a9d0                __sfp_lock_acquire
+
+.text.__sfp_lock_release
+                0x0800a9dc        0xc
+ .text.__sfp_lock_release
+                0x0800a9dc        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x0800a9dc                __sfp_lock_release
+
+.text.__fp_lock_all
+                0x0800a9e8       0x24
+ .text.__fp_lock_all
+                0x0800a9e8       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x0800a9e8                __fp_lock_all
+
+.text.__fp_unlock_all
+                0x0800aa0c       0x24
+ .text.__fp_unlock_all
+                0x0800aa0c       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x0800aa0c                __fp_unlock_all
+
+.text._fwalk_sglue
+                0x0800aa30       0x44
+ .text._fwalk_sglue
+                0x0800aa30       0x44 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+                0x0800aa30                _fwalk_sglue
+
+.text.__sread   0x0800aa74       0x24
+ .text.__sread  0x0800aa74       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+                0x0800aa74                __sread
+
+.text.__seofread
+                0x0800aa98        0x4
+ .text.__seofread
+                0x0800aa98        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+                0x0800aa98                __seofread
+
+.text.__swrite  0x0800aa9c       0x40
+ .text.__swrite
+                0x0800aa9c       0x40 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+                0x0800aa9c                __swrite
+
+.text.__sseek   0x0800aadc       0x24
+ .text.__sseek  0x0800aadc       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+                0x0800aadc                __sseek
+
+.text.__sclose  0x0800ab00        0x8
+ .text.__sclose
+                0x0800ab00        0x8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+                0x0800ab00                __sclose
+
+.text._close_r  0x0800ab08       0x24
+ .text._close_r
+                0x0800ab08       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+                0x0800ab08                _close_r
+
+.text._reclaim_reent
+                0x0800ab2c       0x6c
+ .text._reclaim_reent
+                0x0800ab2c       0x6c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+                0x0800ab2c                _reclaim_reent
+
+.text._lseek_r  0x0800ab98       0x2c
+ .text._lseek_r
+                0x0800ab98       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+                0x0800ab98                _lseek_r
+
+.text._read_r   0x0800abc4       0x2c
+ .text._read_r  0x0800abc4       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+                0x0800abc4                _read_r
+
+.text._write_r  0x0800abf0       0x2c
+ .text._write_r
+                0x0800abf0       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+                0x0800abf0                _write_r
+
+.text.__retarget_lock_init
+                0x0800ac1c        0x4
+ .text.__retarget_lock_init
+                0x0800ac1c        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac1c                __retarget_lock_init
+
+.text.__retarget_lock_init_recursive
+                0x0800ac20        0x4
+ .text.__retarget_lock_init_recursive
+                0x0800ac20        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac20                __retarget_lock_init_recursive
+
+.text.__retarget_lock_close
+                0x0800ac24        0x4
+ .text.__retarget_lock_close
+                0x0800ac24        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac24                __retarget_lock_close
+
+.text.__retarget_lock_close_recursive
+                0x0800ac28        0x4
+ .text.__retarget_lock_close_recursive
+                0x0800ac28        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac28                __retarget_lock_close_recursive
+
+.text.__retarget_lock_acquire
+                0x0800ac2c        0x4
+ .text.__retarget_lock_acquire
+                0x0800ac2c        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac2c                __retarget_lock_acquire
+
+.text.__retarget_lock_acquire_recursive
+                0x0800ac30        0x4
+ .text.__retarget_lock_acquire_recursive
+                0x0800ac30        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac30                __retarget_lock_acquire_recursive
+
+.text.__retarget_lock_try_acquire
+                0x0800ac34        0x4
+ .text.__retarget_lock_try_acquire
+                0x0800ac34        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac34                __retarget_lock_try_acquire
+
+.text.__retarget_lock_try_acquire_recursive
+                0x0800ac38        0x4
+ .text.__retarget_lock_try_acquire_recursive
+                0x0800ac38        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac38                __retarget_lock_try_acquire_recursive
+
+.text.__retarget_lock_release
+                0x0800ac3c        0x4
+ .text.__retarget_lock_release
+                0x0800ac3c        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac3c                __retarget_lock_release
+
+.text.__retarget_lock_release_recursive
+                0x0800ac40        0x4
+ .text.__retarget_lock_release_recursive
+                0x0800ac40        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x0800ac40                __retarget_lock_release_recursive
+
+.text._malloc_trim_r
+                0x0800ac44       0xb8
+ .text._malloc_trim_r
+                0x0800ac44       0xb8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+                0x0800ac44                _malloc_trim_r
+
+.text._free_r   0x0800acfc      0x1e8
+ .text._free_r  0x0800acfc      0x1e8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+                0x0800acfc                _free_r
+
+.text._malloc_r
+                0x0800aee4      0x57c
+ .text._malloc_r
+                0x0800aee4      0x57c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x0800aee4                _malloc_r
+
+.text.__malloc_lock
+                0x0800b460        0xc
+ .text.__malloc_lock
+                0x0800b460        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+                0x0800b460                __malloc_lock
+
+.text.__malloc_unlock
+                0x0800b46c        0xc
+ .text.__malloc_unlock
+                0x0800b46c        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+                0x0800b46c                __malloc_unlock
+
+.text._fclose_r
+                0x0800b478       0xc0
+ .text._fclose_r
+                0x0800b478       0xc0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+                0x0800b478                _fclose_r
+
+.text.fclose    0x0800b538       0x10
+ .text.fclose   0x0800b538       0x10 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+                0x0800b538                fclose
+
+.text.__sflush_r
+                0x0800b548      0x124
+ .text.__sflush_r
+                0x0800b548      0x124 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+                0x0800b548                __sflush_r
+
+.text._fflush_r
+                0x0800b66c       0x54
+ .text._fflush_r
+                0x0800b66c       0x54 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+                0x0800b66c                _fflush_r
+
+.text.fflush    0x0800b6c0       0x74
+ .text.fflush   0x0800b6c0       0x74 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+                0x0800b6c0                fflush
+
+.text._sbrk_r   0x0800b734       0x24
+ .text._sbrk_r  0x0800b734       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+                0x0800b734                _sbrk_r
+
+.text.sysconf   0x0800b758       0x1c
+ .text.sysconf  0x0800b758       0x1c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+                0x0800b758                sysconf
+
+.ARM.extab      0x0800b774        0x0
+ .ARM.extab     0x0800b774        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+
+.ARM.exidx      0x0800b774        0x8
+ .ARM.exidx     0x0800b774        0x8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+
+.rodata.tiny    0x0800b780        0x8
+ .rodata.tiny   0x0800b780        0x8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+
+.rodata.one     0x0800b788        0x8
+ .rodata.one    0x0800b788        0x8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+
+.rel.dyn        0x0800b790        0x0
+ .rel.iplt      0x0800b790        0x0 ./FreeRtos_CM3/Output/event_groups.o
+
+.data           0x20000000        0xc load address 0x0800b790
+                0x20000000                        _sdata = .
+ *(.data)
+ .data          0x20000000        0x0 ./FreeRtos_CM3/Output/croutine.o
+ .data          0x20000000        0x0 ./FreeRtos_CM3/Output/event_groups.o
+ .data          0x20000000        0x0 ./FreeRtos_CM3/Output/heap_4.o
+ .data          0x20000000        0x0 ./FreeRtos_CM3/Output/list.o
+ .data          0x20000000        0x4 ./FreeRtos_CM3/Output/port.o
+ .data          0x20000004        0x0 ./FreeRtos_CM3/Output/queue.o
+ .data          0x20000004        0x0 ./FreeRtos_CM3/Output/stream_buffer.o
+ .data          0x20000004        0x0 ./FreeRtos_CM3/Output/tasks.o
+ .data          0x20000004        0x0 ./FreeRtos_CM3/Output/timers.o
+ .data          0x20000004        0x0 ./Output/config.o
+ .data          0x20000004        0x0 ./Output/freeRTOS_hook.o
+ .data          0x20000004        0x0 ./Output/handler.o
+ .data          0x20000004        0x0 ./Output/main.o
+ .data          0x20000004        0x0 ./Output/startup_STM32F1.o
+ .data          0x20000004        0x0 ./Output/syscalls.o
+ .data          0x20000004        0x0 ./Output/vTask1.o
+ .data          0x20000004        0x0 ./Output/vTask2.o
+ .data          0x20000004        0x0 ./Output/vTask3.o
+ .data          0x20000004        0x0 ./Output/vTask4.o
+ .data          0x20000004        0x0 ./Output/ADC_Driver.o
+ .data          0x20000004        0x0 ./Output/AFIO_Driver.o
+ .data          0x20000004        0x0 ./Output/DMA_Driver.o
+ .data          0x20000004        0x0 ./Output/EXTI_Driver.o
+ .data          0x20000004        0x0 ./Output/FLASH_Driver.o
+ .data          0x20000004        0x0 ./Output/GPIO_Driver.o
+ .data          0x20000004        0x0 ./Output/I2C_Driver.o
+ .data          0x20000004        0x0 ./Output/NVIC_Driver.o
+ .data          0x20000004        0x0 ./Output/RCC_Driver.o
+ .data          0x20000004        0x0 ./Output/SPI_Driver.o
+ .data          0x20000004        0x0 ./Output/TIM_Driver.o
+ .data          0x20000004        0x8 ./Output/USART_Driver.o
+                0x20000004                uartPositionHeadU2
+                0x20000008                uartPositionHeadU3
+ .data          0x2000000c        0x0 ./Output/Encoder.o
+ .data          0x2000000c        0x0 ./Output/Kalman_Filter.o
+ .data          0x2000000c        0x0 ./Output/Motor.o
+ .data          0x2000000c        0x0 ./Output/RC522.o
+ .data          0x2000000c        0x0 ./Output/Servo.o
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+ .data          0x2000000c        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+                0x2000000c                        . = ALIGN (0x4)
+                0x2000000c                        _edata = .
+
+.igot.plt       0x2000000c        0x0 load address 0x0800b79c
+ .igot.plt      0x2000000c        0x0 ./FreeRtos_CM3/Output/event_groups.o
+
+.data._impure_ptr
+                0x2000000c        0x4 load address 0x0800b79c
+ .data._impure_ptr
+                0x2000000c        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+                0x2000000c                _impure_ptr
+
+.data._impure_data
+                0x20000010      0x140 load address 0x0800b7a0
+ .data._impure_data
+                0x20000010      0x140 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+                0x20000010                _impure_data
+
+.data.__sglue   0x20000150        0xc load address 0x0800b8e0
+ .data.__sglue  0x20000150        0xc /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x20000150                __sglue
+
+.data.__malloc_sbrk_base
+                0x2000015c        0x4 load address 0x0800b8ec
+ .data.__malloc_sbrk_base
+                0x2000015c        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x2000015c                __malloc_sbrk_base
+
+.data.__malloc_trim_threshold
+                0x20000160        0x4 load address 0x0800b8f0
+ .data.__malloc_trim_threshold
+                0x20000160        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x20000160                __malloc_trim_threshold
+
+.data.__malloc_av_
+                0x20000168      0x408 load address 0x0800b8f4
+ .data.__malloc_av_
+                0x20000168      0x408 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x20000168                __malloc_av_
+
+.bss            0x20000570     0x2a00 load address 0x0800bcfc
+                0x20000570                        _sbss = .
+ *(.bss)
+ .bss           0x20000570        0x0 ./FreeRtos_CM3/Output/croutine.o
+ .bss           0x20000570        0x0 ./FreeRtos_CM3/Output/event_groups.o
+ .bss           0x20000570     0x281c ./FreeRtos_CM3/Output/heap_4.o
+ .bss           0x20002d8c        0x0 ./FreeRtos_CM3/Output/list.o
+ .bss           0x20002d8c        0x8 ./FreeRtos_CM3/Output/port.o
+ .bss           0x20002d94        0x0 ./FreeRtos_CM3/Output/queue.o
+ .bss           0x20002d94        0x0 ./FreeRtos_CM3/Output/stream_buffer.o
+ .bss           0x20002d94      0x104 ./FreeRtos_CM3/Output/tasks.o
+                0x20002d94                pxCurrentTCB
+ .bss           0x20002e98       0x3c ./FreeRtos_CM3/Output/timers.o
+ .bss           0x20002ed4        0x0 ./Output/config.o
+ .bss           0x20002ed4        0x0 ./Output/freeRTOS_hook.o
+ .bss           0x20002ed4        0x0 ./Output/handler.o
+ .bss           0x20002ed4        0x0 ./Output/main.o
+ .bss           0x20002ed4        0x0 ./Output/startup_STM32F1.o
+ .bss           0x20002ed4        0x4 ./Output/syscalls.o
+ .bss           0x20002ed8        0x4 ./Output/vTask1.o
+                0x20002ed8                g_tem_task1
+ .bss           0x20002edc        0x2 ./Output/vTask2.o
+                0x20002edc                temCNT
+ .bss           0x20002ede        0x8 ./Output/vTask3.o
+                0x20002ede                speedMotor1
+                0x20002ee0                speedMotor2
+                0x20002ee2                speedMotor3
+                0x20002ee4                speedMotor4
+ .bss           0x20002ee6        0x0 ./Output/vTask4.o
+ *fill*         0x20002ee6        0x2 
+ .bss           0x20002ee8       0x24 ./Output/ADC_Driver.o
+                0x20002ee8                clockADC
+                0x20002eec                valueADC1
+ .bss           0x20002f0c        0x0 ./Output/AFIO_Driver.o
+ .bss           0x20002f0c        0x0 ./Output/DMA_Driver.o
+ .bss           0x20002f0c        0x0 ./Output/EXTI_Driver.o
+ .bss           0x20002f0c        0x0 ./Output/FLASH_Driver.o
+ .bss           0x20002f0c        0x0 ./Output/GPIO_Driver.o
+ .bss           0x20002f0c        0x0 ./Output/I2C_Driver.o
+ .bss           0x20002f0c        0x0 ./Output/NVIC_Driver.o
+ .bss           0x20002f0c       0x10 ./Output/RCC_Driver.o
+                0x20002f0c                SystemCoreClock
+                0x20002f10                clockOfHCLK
+                0x20002f14                clockOfPCLK1
+                0x20002f18                clockOfPCLK2
+ .bss           0x20002f1c        0x0 ./Output/SPI_Driver.o
+ .bss           0x20002f1c        0x0 ./Output/TIM_Driver.o
+ .bss           0x20002f1c       0x21 ./Output/USART_Driver.o
+                0x20002f1c                rxBufferU2
+                0x20002f28                rxBufferU3
+                0x20002f3c                rxDataU1
+ *fill*         0x20002f3d        0x3 
+ .bss           0x20002f40       0x2d ./Output/Encoder.o
+                0x20002f40                g_count_pulse
+                0x20002f44                time_pulses
+                0x20002f6c                g_current_pos
+ .bss           0x20002f6d        0x0 ./Output/Kalman_Filter.o
+ .bss           0x20002f6d        0x0 ./Output/Motor.o
+ .bss           0x20002f6d        0x0 ./Output/RC522.o
+ .bss           0x20002f6d        0x0 ./Output/Servo.o
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+ .bss           0x20002f6d        0x0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+ *(.COMMON)
+                0x20002f70                        . = ALIGN (0x4)
+ *fill*         0x20002f6d        0x3 
+                0x20002f70                        _ebss = .
+                0x20002f70                        PROVIDE (_end = .)
+OUTPUT(./Bin/robot_line.elf elf32-littlearm)
+LOAD linker stubs
+
+.bss.__sf       0x20002f70      0x138 load address 0x0800bcfc
+ .bss.__sf      0x20002f70      0x138 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x20002f70                __sf
+
+.bss.__stdio_exit_handler
+                0x200030a8        0x4 load address 0x0800bcfc
+ .bss.__stdio_exit_handler
+                0x200030a8        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+                0x200030a8                __stdio_exit_handler
+
+.bss.errno      0x200030ac        0x4 load address 0x0800bcfc
+ .bss.errno     0x200030ac        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+                0x200030ac                errno
+
+.bss.__lock___arc4random_mutex
+                0x200030b0        0x1 load address 0x0800bcfc
+ .bss.__lock___arc4random_mutex
+                0x200030b0        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030b0                __lock___arc4random_mutex
+
+.bss.__lock___dd_hash_mutex
+                0x200030b4        0x1 load address 0x0800bcfc
+ .bss.__lock___dd_hash_mutex
+                0x200030b4        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030b4                __lock___dd_hash_mutex
+
+.bss.__lock___tz_mutex
+                0x200030b8        0x1 load address 0x0800bcfc
+ .bss.__lock___tz_mutex
+                0x200030b8        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030b8                __lock___tz_mutex
+
+.bss.__lock___env_recursive_mutex
+                0x200030bc        0x1 load address 0x0800bcfc
+ .bss.__lock___env_recursive_mutex
+                0x200030bc        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030bc                __lock___env_recursive_mutex
+
+.bss.__lock___malloc_recursive_mutex
+                0x200030c0        0x1 load address 0x0800bcfc
+ .bss.__lock___malloc_recursive_mutex
+                0x200030c0        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030c0                __lock___malloc_recursive_mutex
+
+.bss.__lock___at_quick_exit_mutex
+                0x200030c4        0x1 load address 0x0800bcfc
+ .bss.__lock___at_quick_exit_mutex
+                0x200030c4        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030c4                __lock___at_quick_exit_mutex
+
+.bss.__lock___atexit_recursive_mutex
+                0x200030c8        0x1 load address 0x0800bcfc
+ .bss.__lock___atexit_recursive_mutex
+                0x200030c8        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030c8                __lock___atexit_recursive_mutex
+
+.bss.__lock___sfp_recursive_mutex
+                0x200030cc        0x1 load address 0x0800bcfc
+ .bss.__lock___sfp_recursive_mutex
+                0x200030cc        0x1 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+                0x200030cc                __lock___sfp_recursive_mutex
+
+.bss.__malloc_current_mallinfo
+                0x200030d0       0x28 load address 0x0800bcfc
+ .bss.__malloc_current_mallinfo
+                0x200030d0       0x28 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x200030d0                __malloc_current_mallinfo
+
+.bss.__malloc_max_total_mem
+                0x200030f8        0x4 load address 0x0800bcfc
+ .bss.__malloc_max_total_mem
+                0x200030f8        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x200030f8                __malloc_max_total_mem
+
+.bss.__malloc_max_sbrked_mem
+                0x200030fc        0x4 load address 0x0800bcfc
+ .bss.__malloc_max_sbrked_mem
+                0x200030fc        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x200030fc                __malloc_max_sbrked_mem
+
+.bss.__malloc_top_pad
+                0x20003100        0x4 load address 0x0800bcfc
+ .bss.__malloc_top_pad
+                0x20003100        0x4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+                0x20003100                __malloc_top_pad
+
+.debug_info     0x00000000     0xaf5e
+ .debug_info    0x00000000       0x73 ./FreeRtos_CM3/Output/croutine.o
+ .debug_info    0x00000073      0x8f4 ./FreeRtos_CM3/Output/event_groups.o
+ .debug_info    0x00000967      0x529 ./FreeRtos_CM3/Output/heap_4.o
+ .debug_info    0x00000e90      0x2ab ./FreeRtos_CM3/Output/list.o
+ .debug_info    0x0000113b      0x493 ./FreeRtos_CM3/Output/port.o
+ .debug_info    0x000015ce     0x13aa ./FreeRtos_CM3/Output/queue.o
+ .debug_info    0x00002978     0x11ef ./FreeRtos_CM3/Output/stream_buffer.o
+ .debug_info    0x00003b67     0x1e83 ./FreeRtos_CM3/Output/tasks.o
+ .debug_info    0x000059ea      0xd93 ./FreeRtos_CM3/Output/timers.o
+ .debug_info    0x0000677d      0x2ec ./Output/config.o
+ .debug_info    0x00006a69       0xe7 ./Output/freeRTOS_hook.o
+ .debug_info    0x00006b50      0x249 ./Output/handler.o
+ .debug_info    0x00006d99      0x1a3 ./Output/main.o
+ .debug_info    0x00006f3c      0x182 ./Output/startup_STM32F1.o
+ .debug_info    0x000070be      0x42e ./Output/syscalls.o
+ .debug_info    0x000074ec      0x108 ./Output/vTask1.o
+ .debug_info    0x000075f4      0x32e ./Output/vTask2.o
+ .debug_info    0x00007922      0x181 ./Output/vTask3.o
+ .debug_info    0x00007aa3      0x193 ./Output/vTask4.o
+ .debug_info    0x00007c36      0x320 ./Output/ADC_Driver.o
+ .debug_info    0x00007f56      0x1b3 ./Output/AFIO_Driver.o
+ .debug_info    0x00008109      0x1fc ./Output/DMA_Driver.o
+ .debug_info    0x00008305      0x10f ./Output/EXTI_Driver.o
+ .debug_info    0x00008414      0x3e2 ./Output/FLASH_Driver.o
+ .debug_info    0x000087f6      0x2a1 ./Output/GPIO_Driver.o
+ .debug_info    0x00008a97      0x3c8 ./Output/I2C_Driver.o
+ .debug_info    0x00008e5f      0x2a2 ./Output/NVIC_Driver.o
+ .debug_info    0x00009101      0x325 ./Output/RCC_Driver.o
+ .debug_info    0x00009426      0x2bc ./Output/SPI_Driver.o
+ .debug_info    0x000096e2      0x484 ./Output/TIM_Driver.o
+ .debug_info    0x00009b66      0x316 ./Output/USART_Driver.o
+ .debug_info    0x00009e7c      0x326 ./Output/Encoder.o
+ .debug_info    0x0000a1a2      0x249 ./Output/Kalman_Filter.o
+ .debug_info    0x0000a3eb      0x35a ./Output/Motor.o
+ .debug_info    0x0000a745      0x4e5 ./Output/RC522.o
+ .debug_info    0x0000ac2a      0x334 ./Output/Servo.o
+
+.debug_abbrev   0x00000000     0x2e5a
+ .debug_abbrev  0x00000000       0x26 ./FreeRtos_CM3/Output/croutine.o
+ .debug_abbrev  0x00000026      0x29d ./FreeRtos_CM3/Output/event_groups.o
+ .debug_abbrev  0x000002c3      0x252 ./FreeRtos_CM3/Output/heap_4.o
+ .debug_abbrev  0x00000515       0xf3 ./FreeRtos_CM3/Output/list.o
+ .debug_abbrev  0x00000608      0x254 ./FreeRtos_CM3/Output/port.o
+ .debug_abbrev  0x0000085c      0x2b2 ./FreeRtos_CM3/Output/queue.o
+ .debug_abbrev  0x00000b0e      0x2bd ./FreeRtos_CM3/Output/stream_buffer.o
+ .debug_abbrev  0x00000dcb      0x35a ./FreeRtos_CM3/Output/tasks.o
+ .debug_abbrev  0x00001125      0x2af ./FreeRtos_CM3/Output/timers.o
+ .debug_abbrev  0x000013d4      0x115 ./Output/config.o
+ .debug_abbrev  0x000014e9       0x93 ./Output/freeRTOS_hook.o
+ .debug_abbrev  0x0000157c       0xcd ./Output/handler.o
+ .debug_abbrev  0x00001649       0xd7 ./Output/main.o
+ .debug_abbrev  0x00001720      0x115 ./Output/startup_STM32F1.o
+ .debug_abbrev  0x00001835       0xfb ./Output/syscalls.o
+ .debug_abbrev  0x00001930       0xba ./Output/vTask1.o
+ .debug_abbrev  0x000019ea       0xea ./Output/vTask2.o
+ .debug_abbrev  0x00001ad4       0xb9 ./Output/vTask3.o
+ .debug_abbrev  0x00001b8d       0xe1 ./Output/vTask4.o
+ .debug_abbrev  0x00001c6e      0x188 ./Output/ADC_Driver.o
+ .debug_abbrev  0x00001df6       0x9f ./Output/AFIO_Driver.o
+ .debug_abbrev  0x00001e95      0x10c ./Output/DMA_Driver.o
+ .debug_abbrev  0x00001fa1       0x8e ./Output/EXTI_Driver.o
+ .debug_abbrev  0x0000202f      0x132 ./Output/FLASH_Driver.o
+ .debug_abbrev  0x00002161       0xe2 ./Output/GPIO_Driver.o
+ .debug_abbrev  0x00002243       0xfc ./Output/I2C_Driver.o
+ .debug_abbrev  0x0000233f       0xce ./Output/NVIC_Driver.o
+ .debug_abbrev  0x0000240d      0x14c ./Output/RCC_Driver.o
+ .debug_abbrev  0x00002559       0xd2 ./Output/SPI_Driver.o
+ .debug_abbrev  0x0000262b      0x129 ./Output/TIM_Driver.o
+ .debug_abbrev  0x00002754       0xc3 ./Output/USART_Driver.o
+ .debug_abbrev  0x00002817      0x1d0 ./Output/Encoder.o
+ .debug_abbrev  0x000029e7      0x108 ./Output/Kalman_Filter.o
+ .debug_abbrev  0x00002aef       0xcc ./Output/Motor.o
+ .debug_abbrev  0x00002bbb      0x1c3 ./Output/RC522.o
+ .debug_abbrev  0x00002d7e       0xdc ./Output/Servo.o
+
+.debug_aranges  0x00000000      0x478
+ .debug_aranges
+                0x00000000       0x18 ./FreeRtos_CM3/Output/croutine.o
+ .debug_aranges
+                0x00000018       0x20 ./FreeRtos_CM3/Output/event_groups.o
+ .debug_aranges
+                0x00000038       0x20 ./FreeRtos_CM3/Output/heap_4.o
+ .debug_aranges
+                0x00000058       0x20 ./FreeRtos_CM3/Output/list.o
+ .debug_aranges
+                0x00000078       0x20 ./FreeRtos_CM3/Output/port.o
+ .debug_aranges
+                0x00000098       0x20 ./FreeRtos_CM3/Output/queue.o
+ .debug_aranges
+                0x000000b8       0x20 ./FreeRtos_CM3/Output/stream_buffer.o
+ .debug_aranges
+                0x000000d8       0x20 ./FreeRtos_CM3/Output/tasks.o
+ .debug_aranges
+                0x000000f8       0x20 ./FreeRtos_CM3/Output/timers.o
+ .debug_aranges
+                0x00000118       0x20 ./Output/config.o
+ .debug_aranges
+                0x00000138       0x20 ./Output/freeRTOS_hook.o
+ .debug_aranges
+                0x00000158       0x20 ./Output/handler.o
+ .debug_aranges
+                0x00000178       0x20 ./Output/main.o
+ .debug_aranges
+                0x00000198       0x20 ./Output/startup_STM32F1.o
+ .debug_aranges
+                0x000001b8       0x20 ./Output/syscalls.o
+ .debug_aranges
+                0x000001d8       0x20 ./Output/vTask1.o
+ .debug_aranges
+                0x000001f8       0x20 ./Output/vTask2.o
+ .debug_aranges
+                0x00000218       0x20 ./Output/vTask3.o
+ .debug_aranges
+                0x00000238       0x20 ./Output/vTask4.o
+ .debug_aranges
+                0x00000258       0x20 ./Output/ADC_Driver.o
+ .debug_aranges
+                0x00000278       0x20 ./Output/AFIO_Driver.o
+ .debug_aranges
+                0x00000298       0x20 ./Output/DMA_Driver.o
+ .debug_aranges
+                0x000002b8       0x20 ./Output/EXTI_Driver.o
+ .debug_aranges
+                0x000002d8       0x20 ./Output/FLASH_Driver.o
+ .debug_aranges
+                0x000002f8       0x20 ./Output/GPIO_Driver.o
+ .debug_aranges
+                0x00000318       0x20 ./Output/I2C_Driver.o
+ .debug_aranges
+                0x00000338       0x20 ./Output/NVIC_Driver.o
+ .debug_aranges
+                0x00000358       0x20 ./Output/RCC_Driver.o
+ .debug_aranges
+                0x00000378       0x20 ./Output/SPI_Driver.o
+ .debug_aranges
+                0x00000398       0x20 ./Output/TIM_Driver.o
+ .debug_aranges
+                0x000003b8       0x20 ./Output/USART_Driver.o
+ .debug_aranges
+                0x000003d8       0x20 ./Output/Encoder.o
+ .debug_aranges
+                0x000003f8       0x20 ./Output/Kalman_Filter.o
+ .debug_aranges
+                0x00000418       0x20 ./Output/Motor.o
+ .debug_aranges
+                0x00000438       0x20 ./Output/RC522.o
+ .debug_aranges
+                0x00000458       0x20 ./Output/Servo.o
+
+.debug_line     0x00000000     0x6d6b
+ .debug_line    0x00000000       0x2b ./FreeRtos_CM3/Output/croutine.o
+ .debug_line    0x0000002b      0x4d7 ./FreeRtos_CM3/Output/event_groups.o
+ .debug_line    0x00000502      0x45b ./FreeRtos_CM3/Output/heap_4.o
+ .debug_line    0x0000095d      0x1cb ./FreeRtos_CM3/Output/list.o
+ .debug_line    0x00000b28      0x31e ./FreeRtos_CM3/Output/port.o
+ .debug_line    0x00000e46      0xce5 ./FreeRtos_CM3/Output/queue.o
+ .debug_line    0x00001b2b      0x8cd ./FreeRtos_CM3/Output/stream_buffer.o
+ .debug_line    0x000023f8     0x106d ./FreeRtos_CM3/Output/tasks.o
+ .debug_line    0x00003465      0x5d1 ./FreeRtos_CM3/Output/timers.o
+ .debug_line    0x00003a36      0x200 ./Output/config.o
+ .debug_line    0x00003c36       0x85 ./Output/freeRTOS_hook.o
+ .debug_line    0x00003cbb      0x17b ./Output/handler.o
+ .debug_line    0x00003e36      0x1a9 ./Output/main.o
+ .debug_line    0x00003fdf      0x101 ./Output/startup_STM32F1.o
+ .debug_line    0x000040e0      0x15e ./Output/syscalls.o
+ .debug_line    0x0000423e      0x17d ./Output/vTask1.o
+ .debug_line    0x000043bb      0x176 ./Output/vTask2.o
+ .debug_line    0x00004531      0x181 ./Output/vTask3.o
+ .debug_line    0x000046b2      0x1e2 ./Output/vTask4.o
+ .debug_line    0x00004894      0x1b1 ./Output/ADC_Driver.o
+ .debug_line    0x00004a45      0x13f ./Output/AFIO_Driver.o
+ .debug_line    0x00004b84      0x168 ./Output/DMA_Driver.o
+ .debug_line    0x00004cec      0x112 ./Output/EXTI_Driver.o
+ .debug_line    0x00004dfe      0x3c8 ./Output/FLASH_Driver.o
+ .debug_line    0x000051c6      0x1e8 ./Output/GPIO_Driver.o
+ .debug_line    0x000053ae      0x40d ./Output/I2C_Driver.o
+ .debug_line    0x000057bb      0x161 ./Output/NVIC_Driver.o
+ .debug_line    0x0000591c      0x33e ./Output/RCC_Driver.o
+ .debug_line    0x00005c5a      0x1d6 ./Output/SPI_Driver.o
+ .debug_line    0x00005e30      0x293 ./Output/TIM_Driver.o
+ .debug_line    0x000060c3      0x187 ./Output/USART_Driver.o
+ .debug_line    0x0000624a      0x3c5 ./Output/Encoder.o
+ .debug_line    0x0000660f      0x13b ./Output/Kalman_Filter.o
+ .debug_line    0x0000674a      0x14b ./Output/Motor.o
+ .debug_line    0x00006895      0x377 ./Output/RC522.o
+ .debug_line    0x00006c0c      0x15f ./Output/Servo.o
+
+.debug_str      0x00000000     0x3419
+ .debug_str     0x00000000     0x3419 ./FreeRtos_CM3/Output/croutine.o
+                                0x151 (size before relaxing)
+ .debug_str     0x00003419      0x602 ./FreeRtos_CM3/Output/event_groups.o
+ .debug_str     0x00003419      0x4fc ./FreeRtos_CM3/Output/heap_4.o
+ .debug_str     0x00003419      0x2a0 ./FreeRtos_CM3/Output/list.o
+ .debug_str     0x00003419      0x40e ./FreeRtos_CM3/Output/port.o
+ .debug_str     0x00003419      0x89a ./FreeRtos_CM3/Output/queue.o
+ .debug_str     0x00003419      0x8bd ./FreeRtos_CM3/Output/stream_buffer.o
+ .debug_str     0x00003419      0xec1 ./FreeRtos_CM3/Output/tasks.o
+ .debug_str     0x00003419      0x89d ./FreeRtos_CM3/Output/timers.o
+ .debug_str     0x00003419      0x2be ./Output/config.o
+ .debug_str     0x00003419      0x1c8 ./Output/freeRTOS_hook.o
+ .debug_str     0x00003419      0x24e ./Output/handler.o
+ .debug_str     0x00003419      0x1fd ./Output/main.o
+ .debug_str     0x00003419      0x1d1 ./Output/startup_STM32F1.o
+ .debug_str     0x00003419      0x2f3 ./Output/syscalls.o
+ .debug_str     0x00003419      0x1ab ./Output/vTask1.o
+ .debug_str     0x00003419      0x2c4 ./Output/vTask2.o
+ .debug_str     0x00003419      0x206 ./Output/vTask3.o
+ .debug_str     0x00003419      0x1e7 ./Output/vTask4.o
+ .debug_str     0x00003419      0x283 ./Output/ADC_Driver.o
+ .debug_str     0x00003419      0x1e6 ./Output/AFIO_Driver.o
+ .debug_str     0x00003419      0x22c ./Output/DMA_Driver.o
+ .debug_str     0x00003419      0x196 ./Output/EXTI_Driver.o
+ .debug_str     0x00003419      0x288 ./Output/FLASH_Driver.o
+ .debug_str     0x00003419      0x234 ./Output/GPIO_Driver.o
+ .debug_str     0x00003419      0x2be ./Output/I2C_Driver.o
+ .debug_str     0x00003419      0x4c7 ./Output/NVIC_Driver.o
+ .debug_str     0x00003419      0x2a5 ./Output/RCC_Driver.o
+ .debug_str     0x00003419      0x282 ./Output/SPI_Driver.o
+ .debug_str     0x00003419      0x35c ./Output/TIM_Driver.o
+ .debug_str     0x00003419      0x299 ./Output/USART_Driver.o
+ .debug_str     0x00003419      0x2a7 ./Output/Encoder.o
+ .debug_str     0x00003419      0x1fb ./Output/Kalman_Filter.o
+ .debug_str     0x00003419      0x2d7 ./Output/Motor.o
+ .debug_str     0x00003419      0x343 ./Output/RC522.o
+ .debug_str     0x00003419      0x2be ./Output/Servo.o
+
+.comment        0x00000000       0x45
+ .comment       0x00000000       0x45 ./FreeRtos_CM3/Output/croutine.o
+                                 0x46 (size before relaxing)
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/event_groups.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/heap_4.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/list.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/port.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/queue.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/stream_buffer.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/tasks.o
+ .comment       0x00000045       0x46 ./FreeRtos_CM3/Output/timers.o
+ .comment       0x00000045       0x46 ./Output/config.o
+ .comment       0x00000045       0x46 ./Output/freeRTOS_hook.o
+ .comment       0x00000045       0x46 ./Output/handler.o
+ .comment       0x00000045       0x46 ./Output/main.o
+ .comment       0x00000045       0x46 ./Output/startup_STM32F1.o
+ .comment       0x00000045       0x46 ./Output/syscalls.o
+ .comment       0x00000045       0x46 ./Output/vTask1.o
+ .comment       0x00000045       0x46 ./Output/vTask2.o
+ .comment       0x00000045       0x46 ./Output/vTask3.o
+ .comment       0x00000045       0x46 ./Output/vTask4.o
+ .comment       0x00000045       0x46 ./Output/ADC_Driver.o
+ .comment       0x00000045       0x46 ./Output/AFIO_Driver.o
+ .comment       0x00000045       0x46 ./Output/DMA_Driver.o
+ .comment       0x00000045       0x46 ./Output/EXTI_Driver.o
+ .comment       0x00000045       0x46 ./Output/FLASH_Driver.o
+ .comment       0x00000045       0x46 ./Output/GPIO_Driver.o
+ .comment       0x00000045       0x46 ./Output/I2C_Driver.o
+ .comment       0x00000045       0x46 ./Output/NVIC_Driver.o
+ .comment       0x00000045       0x46 ./Output/RCC_Driver.o
+ .comment       0x00000045       0x46 ./Output/SPI_Driver.o
+ .comment       0x00000045       0x46 ./Output/TIM_Driver.o
+ .comment       0x00000045       0x46 ./Output/USART_Driver.o
+ .comment       0x00000045       0x46 ./Output/Encoder.o
+ .comment       0x00000045       0x46 ./Output/Kalman_Filter.o
+ .comment       0x00000045       0x46 ./Output/Motor.o
+ .comment       0x00000045       0x46 ./Output/RC522.o
+ .comment       0x00000045       0x46 ./Output/Servo.o
+
+.ARM.attributes
+                0x00000000       0x2b
+ .ARM.attributes
+                0x00000000       0x2d ./FreeRtos_CM3/Output/croutine.o
+ .ARM.attributes
+                0x0000002d       0x2d ./FreeRtos_CM3/Output/event_groups.o
+ .ARM.attributes
+                0x0000005a       0x2d ./FreeRtos_CM3/Output/heap_4.o
+ .ARM.attributes
+                0x00000087       0x2d ./FreeRtos_CM3/Output/list.o
+ .ARM.attributes
+                0x000000b4       0x2d ./FreeRtos_CM3/Output/port.o
+ .ARM.attributes
+                0x000000e1       0x2d ./FreeRtos_CM3/Output/queue.o
+ .ARM.attributes
+                0x0000010e       0x2d ./FreeRtos_CM3/Output/stream_buffer.o
+ .ARM.attributes
+                0x0000013b       0x2d ./FreeRtos_CM3/Output/tasks.o
+ .ARM.attributes
+                0x00000168       0x2d ./FreeRtos_CM3/Output/timers.o
+ .ARM.attributes
+                0x00000195       0x2d ./Output/config.o
+ .ARM.attributes
+                0x000001c2       0x2d ./Output/freeRTOS_hook.o
+ .ARM.attributes
+                0x000001ef       0x2d ./Output/handler.o
+ .ARM.attributes
+                0x0000021c       0x2d ./Output/main.o
+ .ARM.attributes
+                0x00000249       0x2d ./Output/startup_STM32F1.o
+ .ARM.attributes
+                0x00000276       0x2d ./Output/syscalls.o
+ .ARM.attributes
+                0x000002a3       0x2d ./Output/vTask1.o
+ .ARM.attributes
+                0x000002d0       0x2d ./Output/vTask2.o
+ .ARM.attributes
+                0x000002fd       0x2d ./Output/vTask3.o
+ .ARM.attributes
+                0x0000032a       0x2d ./Output/vTask4.o
+ .ARM.attributes
+                0x00000357       0x2d ./Output/ADC_Driver.o
+ .ARM.attributes
+                0x00000384       0x2d ./Output/AFIO_Driver.o
+ .ARM.attributes
+                0x000003b1       0x2d ./Output/DMA_Driver.o
+ .ARM.attributes
+                0x000003de       0x2d ./Output/EXTI_Driver.o
+ .ARM.attributes
+                0x0000040b       0x2d ./Output/FLASH_Driver.o
+ .ARM.attributes
+                0x00000438       0x2d ./Output/GPIO_Driver.o
+ .ARM.attributes
+                0x00000465       0x2d ./Output/I2C_Driver.o
+ .ARM.attributes
+                0x00000492       0x2d ./Output/NVIC_Driver.o
+ .ARM.attributes
+                0x000004bf       0x2d ./Output/RCC_Driver.o
+ .ARM.attributes
+                0x000004ec       0x2d ./Output/SPI_Driver.o
+ .ARM.attributes
+                0x00000519       0x2d ./Output/TIM_Driver.o
+ .ARM.attributes
+                0x00000546       0x2d ./Output/USART_Driver.o
+ .ARM.attributes
+                0x00000573       0x2d ./Output/Encoder.o
+ .ARM.attributes
+                0x000005a0       0x2d ./Output/Kalman_Filter.o
+ .ARM.attributes
+                0x000005cd       0x2d ./Output/Motor.o
+ .ARM.attributes
+                0x000005fa       0x2d ./Output/RC522.o
+ .ARM.attributes
+                0x00000627       0x2d ./Output/Servo.o
+ .ARM.attributes
+                0x00000654       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+ .ARM.attributes
+                0x00000681       0x1b /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+ .ARM.attributes
+                0x0000069c       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+ .ARM.attributes
+                0x000006c9       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+ .ARM.attributes
+                0x000006f6       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+ .ARM.attributes
+                0x00000723       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+ .ARM.attributes
+                0x00000750       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+ .ARM.attributes
+                0x0000077d       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+ .ARM.attributes
+                0x000007aa       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+ .ARM.attributes
+                0x000007d7       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+ .ARM.attributes
+                0x000007f4       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+ .ARM.attributes
+                0x00000811       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .ARM.attributes
+                0x0000082e       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .ARM.attributes
+                0x0000084b       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .ARM.attributes
+                0x00000868       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+ .ARM.attributes
+                0x00000885       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .ARM.attributes
+                0x000008a2       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+ .ARM.attributes
+                0x000008bf       0x1d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)
+ .ARM.attributes
+                0x000008dc       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+ .ARM.attributes
+                0x00000909       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000936       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+ .ARM.attributes
+                0x00000963       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+ .ARM.attributes
+                0x00000990       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+ .ARM.attributes
+                0x000009bd       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+ .ARM.attributes
+                0x000009ea       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000a17       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+ .ARM.attributes
+                0x00000a44       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+ .ARM.attributes
+                0x00000a71       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+ .ARM.attributes
+                0x00000a9e       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+ .ARM.attributes
+                0x00000acb       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000af8       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000b25       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000b52       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+ .ARM.attributes
+                0x00000b7f       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+ .ARM.attributes
+                0x00000bac       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000bd9       0x2d /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+
+.debug_frame    0x00000000     0x30d8
+ .debug_frame   0x00000000      0x180 ./FreeRtos_CM3/Output/event_groups.o
+ .debug_frame   0x00000180      0x150 ./FreeRtos_CM3/Output/heap_4.o
+ .debug_frame   0x000002d0       0xd8 ./FreeRtos_CM3/Output/list.o
+ .debug_frame   0x000003a8      0x198 ./FreeRtos_CM3/Output/port.o
+ .debug_frame   0x00000540      0x35c ./FreeRtos_CM3/Output/queue.o
+ .debug_frame   0x0000089c      0x334 ./FreeRtos_CM3/Output/stream_buffer.o
+ .debug_frame   0x00000bd0      0x710 ./FreeRtos_CM3/Output/tasks.o
+ .debug_frame   0x000012e0      0x378 ./FreeRtos_CM3/Output/timers.o
+ .debug_frame   0x00001658       0x2c ./Output/config.o
+ .debug_frame   0x00001684       0x44 ./Output/freeRTOS_hook.o
+ .debug_frame   0x000016c8       0x6c ./Output/handler.o
+ .debug_frame   0x00001734       0x30 ./Output/main.o
+ .debug_frame   0x00001764       0x50 ./Output/startup_STM32F1.o
+ .debug_frame   0x000017b4      0x128 ./Output/syscalls.o
+ .debug_frame   0x000018dc       0x30 ./Output/vTask1.o
+ .debug_frame   0x0000190c       0x30 ./Output/vTask2.o
+ .debug_frame   0x0000193c       0x30 ./Output/vTask3.o
+ .debug_frame   0x0000196c       0x30 ./Output/vTask4.o
+ .debug_frame   0x0000199c       0x68 ./Output/ADC_Driver.o
+ .debug_frame   0x00001a04       0x30 ./Output/AFIO_Driver.o
+ .debug_frame   0x00001a34       0x58 ./Output/DMA_Driver.o
+ .debug_frame   0x00001a8c       0x30 ./Output/EXTI_Driver.o
+ .debug_frame   0x00001abc      0x178 ./Output/FLASH_Driver.o
+ .debug_frame   0x00001c34       0xe8 ./Output/GPIO_Driver.o
+ .debug_frame   0x00001d1c      0x110 ./Output/I2C_Driver.o
+ .debug_frame   0x00001e2c       0xa4 ./Output/NVIC_Driver.o
+ .debug_frame   0x00001ed0       0x98 ./Output/RCC_Driver.o
+ .debug_frame   0x00001f68       0x78 ./Output/SPI_Driver.o
+ .debug_frame   0x00001fe0       0xd4 ./Output/TIM_Driver.o
+ .debug_frame   0x000020b4       0x70 ./Output/USART_Driver.o
+ .debug_frame   0x00002124       0x9c ./Output/Encoder.o
+ .debug_frame   0x000021c0       0xd0 ./Output/Kalman_Filter.o
+ .debug_frame   0x00002290       0xb0 ./Output/Motor.o
+ .debug_frame   0x00002340      0x1d8 ./Output/RC522.o
+ .debug_frame   0x00002518       0x60 ./Output/Servo.o
+ .debug_frame   0x00002578       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memset.o)
+ .debug_frame   0x000025a4       0x28 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+ .debug_frame   0x000025cc       0x34 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-w_pow.o)
+ .debug_frame   0x00002600       0x20 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_finite.o)
+ .debug_frame   0x00002620       0x80 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_pow.o)
+ .debug_frame   0x000026a0       0x20 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_fabs.o)
+ .debug_frame   0x000026c0       0x30 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-s_scalbn.o)
+ .debug_frame   0x000026f0      0x11c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-math_err.o)
+ .debug_frame   0x0000280c       0x38 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libm.a(libm_a-e_sqrt.o)
+ .debug_frame   0x00002844       0x30 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_frame   0x00002874       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+ .debug_frame   0x00002898       0xac /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_frame   0x00002944       0x50 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_frame   0x00002994       0xc4 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_frame   0x00002a58       0x20 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+ .debug_frame   0x00002a78       0x24 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_frame   0x00002a9c       0x4c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+ .debug_frame   0x00002ae8       0x38 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)
+ .debug_frame   0x00002b20       0x20 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-errno.o)
+ .debug_frame   0x00002b40      0x13c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-findfp.o)
+ .debug_frame   0x00002c7c       0x34 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fwalk.o)
+ .debug_frame   0x00002cb0       0x8c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-stdio.o)
+ .debug_frame   0x00002d3c       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-closer.o)
+ .debug_frame   0x00002d68       0x3c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-reent.o)
+ .debug_frame   0x00002da4       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lseekr.o)
+ .debug_frame   0x00002dd0       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-readr.o)
+ .debug_frame   0x00002dfc       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-writer.o)
+ .debug_frame   0x00002e28       0xb0 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-lock.o)
+ .debug_frame   0x00002ed8       0x84 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-freer.o)
+ .debug_frame   0x00002f5c       0x4c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mallocr.o)
+ .debug_frame   0x00002fa8       0x30 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-mlock.o)
+ .debug_frame   0x00002fd8       0x3c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fclose.o)
+ .debug_frame   0x00003014       0x70 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-fflush.o)
+ .debug_frame   0x00003084       0x2c /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sbrkr.o)
+ .debug_frame   0x000030b0       0x28 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-sysconf.o)
+
+.debug_line_str
+                0x00000000      0x1a8
+ .debug_line_str
+                0x00000000      0x1a8 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc.a(libc_a-memcpy.o)
+                                 0xd8 (size before relaxing)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldf3.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_mulsf3.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubdf3.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivdf3.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_cmpdf2.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_unorddf2.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_fixunsdfsi.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_addsubsf3.o)
+ .debug_line_str
+                0x000001a8       0xc3 /opt/gcc-arm-none-eabi-14.2/bin/../lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a(_arm_muldivsf3.o)

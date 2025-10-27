@@ -1,0 +1,1 @@
+savedcmd_/home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/hello.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/hello.ko /home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/hello.o /home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/hello.mod.o

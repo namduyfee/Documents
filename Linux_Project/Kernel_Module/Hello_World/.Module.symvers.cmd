@@ -1,0 +1,1 @@
+savedcmd_/home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/Module.symvers -T /home/namduy/Documents/Linux_Project/Kernel_Module/Hello_World/modules.order -i Module.symvers -e 
